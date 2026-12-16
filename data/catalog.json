@@ -3,7 +3,7 @@
     "provider": "Google Drive",
     "rootFolderId": "1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
     "rootUrl": "https://drive.google.com/drive/folders/1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
-    "syncedAt": "2026-12-16T01:45:50.535Z",
+    "syncedAt": "2026-12-16T13:00:14.057Z",
     "note": "Gerado automaticamente pelo sync do catalogo."
   },
   "priceRules": [
@@ -1628,26 +1628,6 @@
       "folderPath": "BERMUDAS DE SARJA / BERMUDAS 46",
       "createdTime": "2026-11-26T02:16:23.672Z",
       "modifiedTime": "2026-11-26T02:16:23.684Z"
-    },
-    {
-      "id": "short-bermuda-a-identificar-44-cinza-13w6xvnqm51rmiuzfzgjclymgx0seqsj3",
-      "title": "Short / Bermuda",
-      "category": "Short / Bermuda",
-      "brand": "A identificar",
-      "size": "44",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 99.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "13W6xvNqm51rMIUZfZgjCLyMGx0seQSj3",
-      "fileName": "20260506_170009.jpg",
-      "driveUrl": "https://drive.google.com/file/d/13W6xvNqm51rMIUZfZgjCLyMGx0seQSj3/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=13W6xvNqm51rMIUZfZgjCLyMGx0seQSj3&sz=w900",
-      "folderName": "BERMUDAS DE SARJA",
-      "folderPath": "BERMUDAS DE SARJA / BERMUDAS 44",
-      "createdTime": "2026-11-26T02:15:38.984Z",
-      "modifiedTime": "2026-11-26T02:15:38.996Z"
     },
     {
       "id": "short-bermuda-a-identificar-44-preto-15u-wyxacug43kyrxjfnykgdcncurk5d7",
