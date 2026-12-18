@@ -3,7 +3,7 @@
     "provider": "Google Drive",
     "rootFolderId": "1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
     "rootUrl": "https://drive.google.com/drive/folders/1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
-    "syncedAt": "2026-12-18T06:03:12.207Z",
+    "syncedAt": "2026-12-18T13:30:51.829Z",
     "note": "Gerado automaticamente pelo sync do catalogo."
   },
   "priceRules": [
@@ -168,26 +168,6 @@
       "folderPath": "CAMISAS POLO  / POLO GG",
       "createdTime": "2026-12-15T02:37:21.827Z",
       "modifiedTime": "2026-12-15T02:37:21.842Z"
-    },
-    {
-      "id": "camisa-polo-a-identificar-gg-preto-1akgi4ojpc2sm-vqswh93vyeddrpfzbro",
-      "title": "Camisa polo",
-      "category": "Camisa polo",
-      "brand": "A identificar",
-      "size": "GG",
-      "color": "Preto",
-      "colorSource": "imagem",
-      "price": 99.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1AKgi4ojpc2sm-vqSwh93vyEDDRpfZbRO",
-      "fileName": "20261214_182311.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1AKgi4ojpc2sm-vqSwh93vyEDDRpfZbRO/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1AKgi4ojpc2sm-vqSwh93vyEDDRpfZbRO&sz=w900",
-      "folderName": "CAMISAS POLO ",
-      "folderPath": "CAMISAS POLO  / POLO GG",
-      "createdTime": "2026-12-15T02:37:21.793Z",
-      "modifiedTime": "2026-12-15T02:37:21.808Z"
     },
     {
       "id": "camisa-polo-a-identificar-gg-preto-1fjc4xkxqb5oyquc74udg1w26-ohz217q",
@@ -2228,26 +2208,6 @@
       "folderPath": "CAMISAS POLO  / POLO G",
       "createdTime": "2026-11-24T10:02:30.312Z",
       "modifiedTime": "2026-11-24T10:02:30.319Z"
-    },
-    {
-      "id": "camisa-polo-a-identificar-g-cinza-1mcu57f9pgohnihrineryldurmvcebgpj",
-      "title": "Camisa polo",
-      "category": "Camisa polo",
-      "brand": "A identificar",
-      "size": "G",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 99.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1mCu57f9PgohNIhrINEryLdurMvCEBgPJ",
-      "fileName": "IMG-20261124-WA0012.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1mCu57f9PgohNIhrINEryLdurMvCEBgPJ/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1mCu57f9PgohNIhrINEryLdurMvCEBgPJ&sz=w900",
-      "folderName": "CAMISAS POLO ",
-      "folderPath": "CAMISAS POLO  / POLO G",
-      "createdTime": "2026-11-24T10:02:30.278Z",
-      "modifiedTime": "2026-11-24T10:02:30.297Z"
     },
     {
       "id": "camisa-polo-a-identificar-g-azul-1gzwwk4w-c4ht-nbr3-nlirfh8ajw3jzi",
