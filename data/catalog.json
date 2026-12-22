@@ -3,7 +3,7 @@
     "provider": "Google Drive",
     "rootFolderId": "1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
     "rootUrl": "https://drive.google.com/drive/folders/1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
-    "syncedAt": "2026-12-21T18:25:37.523Z",
+    "syncedAt": "2026-12-22T01:07:05.498Z",
     "note": "Gerado automaticamente pelo sync do catalogo."
   },
   "priceRules": [
@@ -49,6 +49,46 @@
     }
   ],
   "products": [
+    {
+      "id": "camisa-premium-premium-gg-cinza-1lrqnn6se98ccdhld-do0xso9ceoyrkny",
+      "title": "Camisa premium",
+      "category": "Camisa premium",
+      "brand": "Premium",
+      "size": "GG",
+      "color": "Cinza",
+      "colorSource": "imagem",
+      "price": 79.9,
+      "status": "available",
+      "confidence": "path",
+      "driveFileId": "1lrQnN6SE98cCDhLD-Do0XSo9CEoyRkNy",
+      "fileName": "20261028_170433.jpg",
+      "driveUrl": "https://drive.google.com/file/d/1lrQnN6SE98cCDhLD-Do0XSo9CEoyRkNy/view?usp=drivesdk",
+      "image": "https://drive.google.com/thumbnail?id=1lrQnN6SE98cCDhLD-Do0XSo9CEoyRkNy&sz=w900",
+      "folderName": "CAMISAS PREMIUM ",
+      "folderPath": "CAMISAS PREMIUM  / PREMIUM GG",
+      "createdTime": "2026-12-21T19:54:53.845Z",
+      "modifiedTime": "2026-12-21T19:54:53.869Z"
+    },
+    {
+      "id": "camisa-polo-a-identificar-gg-preto-1jzfuklcs12vkqbsjqx-dav1wi4fvmmk",
+      "title": "Camisa polo",
+      "category": "Camisa polo",
+      "brand": "A identificar",
+      "size": "GG",
+      "color": "Preto",
+      "colorSource": "imagem",
+      "price": 99.9,
+      "status": "available",
+      "confidence": "path",
+      "driveFileId": "1jzFuklCS12VkQBSJQX_DaV1WI4fVmMk-",
+      "fileName": "20261214_182649.jpg",
+      "driveUrl": "https://drive.google.com/file/d/1jzFuklCS12VkQBSJQX_DaV1WI4fVmMk-/view?usp=drivesdk",
+      "image": "https://drive.google.com/thumbnail?id=1jzFuklCS12VkQBSJQX_DaV1WI4fVmMk-&sz=w900",
+      "folderName": "CAMISAS POLO ",
+      "folderPath": "CAMISAS POLO  / POLO GG",
+      "createdTime": "2026-12-21T18:37:08.701Z",
+      "modifiedTime": "2026-12-21T18:37:08.721Z"
+    },
     {
       "id": "camisa-polo-a-identificar-m-azul-10d11fe-zvtzk42yybwh3vhk-yijww9qu",
       "title": "Camisa polo",
