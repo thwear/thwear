@@ -3,7 +3,7 @@
     "provider": "Google Drive",
     "rootFolderId": "1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
     "rootUrl": "https://drive.google.com/drive/folders/1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
-    "syncedAt": "2026-12-30T08:50:05.015Z",
+    "syncedAt": "2026-12-30T16:42:20.472Z",
     "note": "Gerado automaticamente pelo sync do catalogo."
   },
   "priceRules": [
@@ -3770,26 +3770,6 @@
       "modifiedTime": "2026-10-13T10:11:36.870Z"
     },
     {
-      "id": "camisa-premium-premium-m-cinza-1o-aafcp4ujspp1jxaqaut-z0uavxn8bw",
-      "title": "Camisa premium",
-      "category": "Camisa premium",
-      "brand": "Premium",
-      "size": "M",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 79.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1O_aaFcP4UJSpP1jxaqAUT_z0UAvXN8bW",
-      "fileName": "IMG-20261013-WA0018.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1O_aaFcP4UJSpP1jxaqAUT_z0UAvXN8bW/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1O_aaFcP4UJSpP1jxaqAUT_z0UAvXN8bW&sz=w900",
-      "folderName": "CAMISAS PREMIUM ",
-      "folderPath": "CAMISAS PREMIUM  / PREMIUM M",
-      "createdTime": "2026-10-13T10:11:36.849Z",
-      "modifiedTime": "2026-10-13T10:11:36.853Z"
-    },
-    {
       "id": "camisa-premium-premium-p-cinza-1ww2nij1uvsybsu-0xmonlaemlxugp8zn",
       "title": "Camisa premium",
       "category": "Camisa premium",
@@ -7348,26 +7328,6 @@
       "folderPath": "SHORT DE SARJA / SHORT P",
       "createdTime": "2026-03-18T09:51:26.948Z",
       "modifiedTime": "2026-03-18T09:51:26.960Z"
-    },
-    {
-      "id": "camisa-polo-a-identificar-gg-cinza-1wefpp2utfx71b-jab2gw9cgj9k8c89ay",
-      "title": "Camisa polo",
-      "category": "Camisa polo",
-      "brand": "A identificar",
-      "size": "GG",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 99.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1wEFPp2uTFx71b_jAB2gw9CGJ9K8c89AY",
-      "fileName": "IMG-20260301-WA0026.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1wEFPp2uTFx71b_jAB2gw9CGJ9K8c89AY/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1wEFPp2uTFx71b_jAB2gw9CGJ9K8c89AY&sz=w900",
-      "folderName": "CAMISAS POLO ",
-      "folderPath": "CAMISAS POLO  / POLO GG",
-      "createdTime": "2026-03-01T14:28:08.983Z",
-      "modifiedTime": "2026-03-01T14:28:08.992Z"
     },
     {
       "id": "camisa-premium-premium-m-cinza-1hygatocizllolu-0fkjhuzybyijnwchr",
